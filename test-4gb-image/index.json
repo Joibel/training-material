@@ -1,0 +1,30 @@
+{
+  "title": "Test: Argo on the 4GB image",
+  "description": "Throwaway scenario to time Argo Workflows setup on kubernetes-kubeadm-1node-4GB using the lighter-killercoda branch.",
+  "details": {
+    "intro": {
+      "text": "intro.md",
+      "foreground": "foreground.sh"
+    },
+    "steps": [
+      {
+        "title": "Check the environment",
+        "text": "check.md"
+      }
+    ],
+    "assets": {
+      "host01": [
+        {
+          "file": "artifacts-workflow.yaml",
+          "target": "."
+        }
+      ]
+    },
+    "finish": {
+      "text": "finish.md"
+    }
+  },
+  "backend": {
+    "imageid": "kubernetes-kubeadm-1node-4GB"
+  }
+}
